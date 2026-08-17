@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+TestResults/
+.vs/
+*.user
+appsettings.Development.json
+appsettings.Production.json
+*.db
+*.db-shm
+*.db-wal
